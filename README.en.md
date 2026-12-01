@@ -2,6 +2,8 @@
 
 # Noah Chien
 
+**Start with my [career summary](https://noahchien.github.io/portfolio/career.en.html)** for my project responsibilities, selected results, and technical background. It is also formatted for printing or saving as PDF. [中文版](https://noahchien.github.io/portfolio/career.html)
+
 [繁體中文](README.md)　／　**English**
 
 **Project Manager / Senior Software Engineer**　|　10+ years in software development

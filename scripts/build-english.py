@@ -22,6 +22,7 @@ class EnglishPage(HTMLParser):
             if value is not None:
                 if key=='lang':value='en'
                 elif key=='href' and value=='en.html':value='index.html'
+                elif key=='href' and value=='career.html':value='career.en.html'
                 elif key=='href' and value.endswith('/about.md'):value=value.replace('/about.md','/about.en.md')
                 elif key=='href' and '/projects/' in value and value.endswith('.md'):value=value[:-3]+'.en.md'
                 elif key=='content' and value.endswith('/assets/cover.svg'):value=value.replace('cover.svg','cover-en.svg')

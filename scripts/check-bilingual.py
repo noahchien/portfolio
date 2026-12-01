@@ -12,7 +12,8 @@ class Page(HTMLParser):
         for key in ('href','src'):
             if key in a:self.refs.append(a[key])
     def handle_data(self,data):self.text.append(data)
-for name,lang,switch in [('index.html','zh-Hant','en.html'),('en.html','en','index.html')]:
+for name,lang,switch in [('index.html','zh-Hant','en.html'),('en.html','en','index.html'),
+                         ('career.html','zh-Hant','career.en.html'),('career.en.html','en','career.html')]:
     p=Page();p.feed((root/'docs'/name).read_text(encoding='utf8'))
     assert p.lang==lang,(name,p.lang)
     assert switch in p.refs,(name,'language switch absent')

@@ -10,6 +10,8 @@
 
 [作品集網站](https://noahchien.github.io/portfolio/)　·　[工程案例](projects/work.md)　·　[職涯背景](about.md)　·　[小說](projects/novel.md)　·　[遊戲](projects/cryptfall.md)
 
+**初次認識我，可以先看[求職摘要](https://noahchien.github.io/portfolio/career.html)**：專案責任、代表成果與技術背景整理在同一頁，也可列印成 PDF。[English summary](https://noahchien.github.io/portfolio/career.en.html)
+
 我做過語音應用、保險、信託與證券系統，從開發、系統分析做到專案規劃。現在在康和證券負責風控與交易系統，近期主要在做 FPGA 低延遲交易：交大五年期產學合作案，我在第三年中途接任專案 PM，之後開發人力由三人縮為一人，依原訂工期估算提前一年以上完成開發。
 
 我擅長處理沒人熟悉、資源又不夠的問題：先把需求和現況釐清，找出真正卡住的地方，必要時自己寫工具，讓團隊不用一再卡在同一件事上。

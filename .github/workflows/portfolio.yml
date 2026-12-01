@@ -1,0 +1,92 @@
+name: Portfolio publication
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the checked main version to Pages and create the Mac backup package
+        required: true
+        default: false
+        type: boolean
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-publication
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      publish: ${{ steps.gate.outputs.publish }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Evaluate publication request from trusted main only
+        id: gate
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REF_NAME: ${{ github.ref }}
+          MANUAL_PUBLISH: ${{ inputs.publish }}
+          HEAD_MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          python3 - <<'PY'
+          import os
+          requested = ((os.environ['EVENT_NAME'] == 'workflow_dispatch' and os.environ['MANUAL_PUBLISH'] == 'true') or
+                       (os.environ['EVENT_NAME'] == 'push' and '[發布網站]' in os.environ['HEAD_MESSAGE']))
+          publish = requested and os.environ['REF_NAME'] == 'refs/heads/main'
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('publish=' + str(publish).lower() + '\n')
+          PY
+      - name: Check bilingual pages and package the complete static site
+        run: |
+          python3 scripts/build-english.py
+          git diff --exit-code -- docs/en.html
+          python3 scripts/check-bilingual.py
+          python3 scripts/package-site.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: portfolio-package
+          path: |
+            .publish/portfolio-site.zip
+            .publish/portfolio-site.zip.sha256
+            .publish/release-manifest.json
+          retention-days: 7
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        if: steps.gate.outputs.publish == 'true'
+        with:
+          path: .publish/site
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        id: deployment
+  record-success:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: portfolio-package
+          path: .publish
+      - name: Record the successfully deployed immutable package for Mac
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/publish-release.py
