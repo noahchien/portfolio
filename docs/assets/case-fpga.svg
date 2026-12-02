@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title"><title id="title">FPGA risk-control and validation illustration</title>
+<defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f7fbff"/><stop offset="1" stop-color="#e5f0f9"/></linearGradient><linearGradient id="chip" x2="1" y2="1"><stop stop-color="#366c95"/><stop offset="1" stop-color="#18344e"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfdfec" stroke-width=".8"/></pattern></defs>
+<rect width="900" height="560" fill="url(#paper)"/><rect width="900" height="560" fill="url(#grid)" opacity=".55"/>
+<g font-family="Arial,sans-serif">
+<ellipse cx="450" cy="413" rx="240" ry="48" fill="#c9dcea" opacity=".5"/>
+<g fill="none" stroke="#9cbdd3" stroke-width="3"><path d="M70 290H215V155H360M715 274h115M660 340h60v115h110M196 358H70M484 155V94h250"/>
+<circle cx="70" cy="290" r="7" fill="#fff"/><circle cx="830" cy="274" r="7" fill="#fff"/><circle cx="830" cy="455" r="7" fill="#fff"/><circle cx="70" cy="358" r="7" fill="#fff"/><circle cx="734" cy="94" r="7" fill="#fff"/>
+<path d="M310 205v-42m0 232v42"/><path d="M345 205v-42m0 232v42"/><path d="M380 205v-42m0 232v42"/><path d="M415 205v-42m0 232v42"/><path d="M450 205v-42m0 232v42"/><path d="M485 205v-42m0 232v42"/><path d="M520 205v-42m0 232v42"/><path d="M555 205v-42m0 232v42"/><path d="M280 230h-44m350 0h44"/><path d="M280 260h-44m350 0h44"/><path d="M280 290h-44m350 0h44"/><path d="M280 320h-44m350 0h44"/><path d="M280 350h-44m350 0h44"/></g>
+<rect x="275" y="200" width="350" height="210" rx="22" fill="#c8dce9"/><rect x="280" y="187" width="340" height="210" rx="20" fill="url(#chip)"/><rect x="303" y="209" width="294" height="165" rx="10" fill="none" stroke="#9ec9e0" opacity=".7"/>
+<text x="450" y="280" text-anchor="middle" fill="#fff" font-size="39" font-weight="700">FPGA</text><text x="450" y="316" text-anchor="middle" fill="#c7e2f2" font-size="17">Rules · Logic · Validation</text>
+<g fill="#fff" stroke="#bfd4e3"><rect x="65" y="91" width="172" height="75" rx="12"/><rect x="668" y="175" width="172" height="75" rx="12"/><rect x="645" y="362" width="195" height="75" rx="12"/></g>
+<g fill="#254863" font-size="18" font-weight="600"><text x="87" y="124">Risk rules</text><text x="690" y="207">Reference model</text><text x="667" y="393">Hardware checks</text></g>
+<g fill="#6b879b" font-size="14"><text x="87" y="147">A shared specification</text><text x="690" y="230">Compare each decision</text><text x="667" y="416">Measure on real devices</text></g>
+<circle cx="775" cy="92" r="22" fill="#d9ebdf"/><path d="m765 92 7 7 12-15" fill="none" stroke="#39735c" stroke-width="4" stroke-linecap="round"/>
+<text x="65" y="500" fill="#486c85" font-size="16">From a rule to a decision you can verify.</text></g></svg>

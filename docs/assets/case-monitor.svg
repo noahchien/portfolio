@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title"><title id="title">Configurable log checks and alert routing illustration</title>
+<defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#f7fbff"/><stop offset="1" stop-color="#e5f0f9"/></linearGradient><linearGradient id="chip" x2="1" y2="1"><stop stop-color="#366c95"/><stop offset="1" stop-color="#18344e"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#cfdfec" stroke-width=".8"/></pattern></defs>
+<rect width="900" height="560" fill="url(#paper)"/><rect width="900" height="560" fill="url(#grid)" opacity=".55"/>
+<g font-family="Arial,sans-serif">
+<g fill="none" stroke="#9bbdd3" stroke-width="3"><path d="M222 172H330v115h110M222 362H330v-75h110M584 287H692V174h80M692 287v113h80"/><circle cx="330" cy="287" r="6" fill="#fff"/></g>
+<g fill="#fff" stroke="#c1d7e7"><rect x="68" y="114" width="192" height="112" rx="13"/><rect x="68" y="304" width="192" height="112" rx="13"/><rect x="730" y="120" width="120" height="104" rx="13"/><rect x="730" y="346" width="120" height="104" rx="13"/></g>
+<g fill="#b7cfe0"><rect x="92" y="140" width="20" height="9" rx="3"/><rect x="92" y="159" width="133" height="6" rx="3"/><rect x="92" y="175" width="115" height="6" rx="3"/><rect x="92" y="191" width="91" height="6" rx="3"/><rect x="92" y="330" width="20" height="9" rx="3"/><rect x="92" y="349" width="133" height="6" rx="3"/><rect x="92" y="365" width="115" height="6" rx="3"/><rect x="92" y="381" width="91" height="6" rx="3"/></g>
+<circle cx="498" cy="287" r="92" fill="#dcebf5"/><circle cx="498" cy="287" r="70" fill="#23688f"/><path d="m472 287 17 18 37-42" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="498" y="423" text-anchor="middle" fill="#254863" font-size="22" font-weight="600">Configurable checks</text><text x="498" y="454" text-anchor="middle" fill="#68849a" font-size="16">Files · Keywords · INI rules</text>
+<path d="M766 157h48v31h-29l-13 9v-9h-6Z" fill="#5a977b"/><path d="m769 388 43-17-12 41-12-14-11 6 3-14Z" fill="#5596bb"/>
+<text x="790" y="254" text-anchor="middle" fill="#52748b" font-size="17">LINE</text><text x="790" y="480" text-anchor="middle" fill="#52748b" font-size="17">Telegram</text>
+<text x="68" y="475" fill="#486c85" font-size="16">Make the important signal easier to notice.</text></g></svg>

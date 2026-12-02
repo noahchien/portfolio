@@ -45,7 +45,7 @@ for language, c in COPY.items():
     page = f'''<!doctype html>
 <html lang="{c['lang']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="{e(c['intro'], quote=True)}"><title>{e(c['name'])} | {e(c['title'])}</title>
-<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="career.css"></head><body>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="career.css"><link rel="stylesheet" href="light.css"></head><body>
 <header class="summary-nav"><a href="{c['homeFile']}">{e(c['home'])}</a><a href="{c['other']}" lang="{'en' if language == 'zh' else 'zh-Hant'}">{c['switch']}</a><button onclick="window.print()">{e(c['print'])}</button></header>
 <main class="summary"><div class="summary-intro"><p class="summary-name">{e(c['name'])}</p><h1>{e(c['tagline'])}</h1><p class="summary-role">{e(c['title'])}</p><p>{e(c['intro'])}</p>
 <a href="https://github.com/noahchien">{e(c['github'])}</a></div>
